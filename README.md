@@ -9,7 +9,7 @@ It has light and dark themes and a "save to contacts" file.
 3. Add your own `resume.pdf` next to `index.html`.
 4. Change colours in `:root` and the dark-mode block in `css/style.css`.
 
-Everything published here is public, including your phone number.
+Everything published here is public.
 
 ## Publish on GitHub Pages
 1. Create a public repository named `digital-card`.
